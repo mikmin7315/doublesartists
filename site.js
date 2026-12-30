@@ -7,7 +7,7 @@ $('#nav').onclick=e=>{if(e.target.closest('a'))menu(false)};
 $('.brand').addEventListener('click',()=>menu(false));
 addEventListener('keydown',e=>{if(e.key==='Escape'&&bar.classList.contains('open')){menu(false);burger.focus()}});
 matchMedia('(min-width:821px)').addEventListener('change',()=>menu(false));
-still.onclick=()=>still.setAttribute('aria-pressed',document.documentElement.classList.toggle('paused'));
+still.onclick=()=>still.textContent=document.documentElement.classList.toggle('paused')?still.dataset.go:still.dataset.stop;
 copy.onclick=async()=>{
  const tel=$('.tel'),out=copy.nextElementSibling;let ok=false;
  try{await navigator.clipboard.writeText(tel.textContent);ok=true}catch{
