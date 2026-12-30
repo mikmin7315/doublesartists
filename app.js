@@ -1,30 +1,30 @@
 'use strict';
 const $ = s=>document.querySelector(s), $$ = s=>Array.from(document.querySelectorAll(s));
 const services = [
- {name:['Artist','Management'],label:['대중음악','Popular music'],tag:['무대가 기다리는 아티스트','Artists made for the stage'],copy:['더블에스는 가수, 밴드, 공연팀을 발굴하고 음반과 무대를 함께 만듭니다.','We discover singers, bands and performance teams, and build their records and shows with them.']},
- {name:['Live &','Events'],label:['행사·공연 기획','Live & events'],tag:['행사에 꼭 맞는 무대를 만듭니다','The right act for every occasion'],copy:['기업 행사와 지역 축제, 단독 공연까지 자리의 성격에 맞춰 출연진과 무대를 기획합니다.','We plan line-ups and stages for company events, local festivals and headline shows.']},
- {name:['Music & Film','Production'],label:['음반·영상 제작','Music & film'],tag:['목소리와 무대를 작품으로 남깁니다','Voices and stages, on record and on film'],copy:['곡을 고르고 제작진을 꾸려 녹음과 촬영을 진행합니다. 발매 일정과 홍보도 함께 계획합니다.','We choose songs, assemble a crew, record and film, then plan the release and promotion.']},
- {name:['Classical &','Crossover'],label:['클래식·연주자','Classical'],tag:['클래식 무대도 함께합니다','A home for classical musicians too'],copy:['연주회와 협연, 해외 공연을 기획하고 대중음악과 클래식이 만나는 무대를 만듭니다.','We plan recitals, collaborations and concerts abroad, and stages where pop meets classical.']}
+ {name:['Artist','Management'],label:['매니지먼트','Management'],tag:['밴드와 연주자를 위한 매니지먼트','Management for bands and musicians'],copy:['연주에만 집중하세요. 섭외와 일정, 음반과 공연은 더블에스가 관리합니다.','You focus on playing. We look after bookings, schedules, records and shows.']},
+ {name:['Live &','Events'],label:['공연·행사','Live & events'],tag:['연주가 주인공인 무대를 만듭니다','Stages where the players lead'],copy:['클럽 공연과 지역 축제, 기업 행사까지 밴드와 연주자에게 맞는 무대를 찾고 기획합니다.','From club nights to festivals and company events, we find and plan the right stage for each act.']},
+ {name:['Music & Film','Production'],label:['음반·영상 제작','Music & film'],tag:['연주를 음반과 영상으로 남깁니다','Your playing, on record and on film'],copy:['곡을 고르고 제작진을 꾸려 녹음과 촬영을 진행합니다. 발매 일정과 홍보도 함께 계획합니다.','We choose repertoire, assemble a crew, record and film, then plan the release and promotion.']},
+ {name:['Classical &','Crossover'],label:['클래식·협업','Crossover'],tag:['클래식 연주자도 함께합니다','A home for classical players too'],copy:['연주회와 협연을 기획하고 밴드와 클래식 악기가 만나는 무대를 만듭니다.','We plan recitals and collaborations, and stages where bands meet classical instruments.']}
 ];
 const words={
  skip:['사업 분야 바로가기','Skip to services'], more:['사업 분야 보기','Explore our work'], inquiry:['프로젝트 기획안 보기','Explore our concepts'],
  specialty:['더블에스 아티스트 매니지먼트','DOUBLE S ARTIST MANAGEMENT'],
- projectNote:['라이브 무대부터 협업 공연까지, 세 가지 기획안','Three concepts, from live shows to collaborations'],
+ projectNote:['밴드 라이브부터 악기 협업까지, 세 가지 기획안','Three concepts, from band shows to collaborations'],
  sheetInfo:['국문·영문 소개서 내려받기','Download a one-page introduction'],
  notice:['프로젝트 기획을 설명하기 위해 힉스필드로 제작한 연출 이미지입니다.','These images were created with Higgsfield to illustrate the project concepts.'],
  talk:['협업 문의','Get in touch'], contactTitle:['협업 문의','Get in touch'],
- contactIntro:['공연과 행사 섭외, 음반·영상 제작, 아티스트 활동에 대해 더블에스와 이야기해 보세요.','Talk to Double S about booking a show, making a record or film, or working with us as an artist.'],
+ contactIntro:['밴드·연주자 섭외, 음반·영상 제작, 소속 활동에 대해 더블에스와 이야기해 보세요.','Talk to Double S about booking a band or musician, making a record or film, or joining us as an artist.'],
  number:['010-7374-7315','+82 10 7374 7315'],copy:['번호 복사','Copy number'],
- heading:['아티스트와 함께 만드는\n다음 무대','Building the next stage\nwith our artists'],
- story:['더블에스는 대중음악을 중심으로 클래식까지 함께하는 아티스트 매니지먼트사입니다. 아티스트를 발굴해 트레이닝하고, 음반과 영상, 공연을 기획합니다.','Double S is a Korean artist management company with popular music at its heart and classical music alongside it. We discover and train artists, and plan their records, films and shows.'],
- development:['대중음악 매니지먼트','Popular music management'],
- devbody:['가수, 밴드, 공연팀을 발굴합니다. 보컬과 무대 트레이닝을 함께 준비하고, 음반 발매와 공연을 한 해의 활동 계획으로 엮습니다.','We discover singers, bands and performance teams, prepare vocal and stage training, and build a yearly plan around releases and shows.'],
- music:['행사·공연 기획','Live shows and events'],
- musicbody:['기업 행사, 지자체 축제, 브랜드 행사에 맞는 출연진을 구성합니다. 공연 시간과 곡 순서, 음향과 조명, 리허설 일정까지 조율합니다.','We put together acts for company events, public festivals and brand occasions, and coordinate set lists, sound, lighting and rehearsals.'],
+ heading:['연주하는 사람들을 위한\n엔터테인먼트 회사','An entertainment company\nfor people who play'],
+ story:['더블에스는 밴드와 악기 연주자를 관리하는 엔터테인먼트 회사입니다. 대중음악을 중심으로 클래식까지, 기타·베이스·드럼·건반·현악기를 연주하는 아티스트의 섭외와 일정, 음반과 공연을 맡습니다.','Double S is a Korean entertainment company that manages bands and instrumentalists. Centred on popular music and open to classical, we handle bookings, schedules, records and shows for artists who play guitar, bass, drums, keys and strings.'],
+ development:['밴드·연주자 매니지먼트','Band and musician management'],
+ devbody:['밴드와 연주자를 발굴해 활동을 관리합니다. 섭외 문의와 일정, 출연 조건을 조율하고 프로필과 연주 영상을 준비해 한 해의 활동 계획을 함께 세웁니다.','We discover bands and musicians and manage their work: handling enquiries, schedules and terms, preparing profiles and performance videos, and planning the year together.'],
+ music:['공연·행사 기획','Live shows and events'],
+ musicbody:['클럽 공연, 지역 축제, 기업 행사에 맞는 밴드와 연주자를 구성합니다. 연주 시간과 곡 순서, 악기와 음향, 리허설 일정까지 조율합니다.','We put together bands and players for club nights, local festivals and company events, and coordinate set lists, backline, sound and rehearsals.'],
  partnership:['음반·영상 제작','Music and film production'],
- partbody:['싱글과 라이브 영상을 기획합니다. 작곡가, 프로듀서, 영상 감독과 팀을 꾸리고 발매 일정과 홍보를 조율합니다.','We plan singles and live films, bring composers, producers and directors together, and coordinate releases and promotion.'],
- touring:['클래식·연주자','Classical musicians'],
- tourbody:['연주회와 협연, 해외 공연을 기획합니다. 영문 소개 자료를 준비하고 가수와 연주자가 함께하는 무대도 만듭니다.','We plan recitals, collaborations and concerts abroad, prepare English materials, and create stages that singers and instrumentalists share.'],
+ partbody:['연주곡과 밴드 음원, 라이브 영상을 기획합니다. 작곡가, 프로듀서, 영상 감독과 팀을 꾸리고 발매 일정과 홍보를 조율합니다.','We plan instrumental tracks, band releases and live films, bring composers, producers and directors together, and coordinate releases and promotion.'],
+ touring:['클래식·악기 협업','Classical and crossover'],
+ tourbody:['연주회와 협연, 해외 공연을 기획합니다. 영문 소개 자료를 준비하고 밴드와 클래식 연주자가 함께하는 무대도 만듭니다.','We plan recitals, collaborations and concerts abroad, prepare English materials, and create stages that bands and classical players share.'],
  footer:['더블에스 아티스트 매니지먼트','Double S Artist Management']
 };
 let lang=0,current=0;
@@ -56,9 +56,9 @@ function show(html){
  if(!panel.open)panel.showModal();panel.scrollTop=0;$('#close').focus({preventScroll:true})
 }
 const concepts=[
- {pic:'live',tag:'VOCAL & BAND  /  LIVE',title:['오늘 밤, 라이브','Live Tonight'],type:['보컬과 밴드 · 라이브 무대','Vocal and band · Live show'],body:['보컬 한 명과 밴드가 작은 공연장에서 한 시간의 무대를 꾸밉니다. 익숙한 노래를 밴드 편곡으로 새롭게 들려주고, 마지막에 아티스트의 신곡을 처음 공개합니다.','A singer and a band fill a small venue for an hour. Familiar songs return in new band arrangements, and the set ends with the first performance of an original single.'],role:['곡 순서와 편곡을 정하고 공연을 라이브 영상으로 촬영해 신곡 발매 홍보로 이어 갑니다.','Shape the set list and arrangements, film the show and use the footage to promote the release.']},
- {pic:'team',tag:'FESTIVAL  /  EVENT',title:['축제의 첫 무대','Opening the Festival'],type:['공연팀 · 축제와 기업 행사','Performance team · Festivals and events'],body:['퍼포먼스 팀이 행사의 문을 여는 20분 무대입니다. 강한 오프닝으로 시선을 모으고, 관객이 함께 따라 하는 구간을 지나 다음 순서로 자연스럽게 이어집니다.','A performance team opens the event with a twenty-minute set. A strong first number draws the crowd in, a section invites them to join, and the energy carries into the next act.'],role:['행사 성격에 맞춰 출연진과 구성을 제안하고 음향, 조명, 리허설 일정을 주최 측과 조율합니다.','Propose the line-up and running order, then coordinate sound, lighting and rehearsals with the organiser.']},
- {pic:'duet',tag:'CELLO & VOCAL  /  CROSSOVER',title:['첼로와 목소리','Cello and Voice'],type:['첼로와 보컬 · 협업 무대','Cello and vocal · Collaboration'],body:['첼로 한 대와 목소리 하나로 대중가요를 다시 부릅니다. 첼로가 반주와 선율을 번갈아 맡고, 후렴에서는 두 소리가 나란히 노래합니다.','One cello and one voice revisit popular songs. The cello moves between accompaniment and melody, and in the chorus the two sing side by side.'],role:['두 사람에게 맞는 곡을 고르고 편곡을 의뢰해 공연장과 행사에서 선보일 프로그램으로 만듭니다.','Choose songs that suit both artists, commission arrangements and turn them into a programme for venues and events.']}
+ {pic:'band',tag:'BAND  /  LIVE',title:['네 사람의 합','Four in the Room'],type:['4인조 밴드 · 라이브 무대','Four-piece band · Live show'],body:['기타, 베이스, 건반, 드럼이 작은 공연장에서 한 시간의 연주를 들려줍니다. 익숙한 곡을 밴드 편곡으로 다시 연주하고, 마지막에 자작곡을 처음 공개합니다.','Guitar, bass, keys and drums fill a small venue for an hour. Familiar songs return in new band arrangements, and the set ends with the first performance of an original.'],role:['공연장과 일정을 잡고 곡 순서를 함께 정합니다. 공연을 라이브 영상으로 촬영해 발매 홍보로 이어 갑니다.','Book the venue, shape the set list with the band, film the show and use the footage to promote the release.']},
+ {pic:'guitar',tag:'GUITAR  /  FILM',title:['기타 한 대, 세 장면','One Guitar, Three Scenes'],type:['일렉기타 · 연주 영상','Electric guitar · Performance film'],body:['기타리스트 한 명이 같은 멜로디를 세 가지 소리로 연주합니다. 깨끗한 톤, 거친 드라이브, 길게 남는 잔향에 맞춰 조명과 장면이 바뀝니다.','One guitarist plays the same melody three ways. Clean tones, overdrive and a long reverb tail each cue a change of light and scene.'],role:['연주자의 소리가 잘 드러나는 곡을 고르고 영상을 제작해 섭외와 브랜드 협업에 쓸 소개 자료로 만듭니다.','Choose a piece that shows the player’s sound, produce the film and turn it into a calling card for bookings and brand work.']},
+ {pic:'strings',tag:'CELLO & GUITAR  /  CROSSOVER',title:['첼로와 일렉기타','Cello Meets Electric'],type:['첼로와 일렉기타 · 협업 무대','Cello and electric guitar · Collaboration'],body:['첼로와 일렉기타가 대중가요를 악기만으로 다시 연주합니다. 두 악기가 반주와 선율을 번갈아 맡고, 후렴에서는 나란히 멜로디를 이끕니다.','A cello and an electric guitar revisit popular songs without words. They trade accompaniment and melody, then carry the chorus side by side.'],role:['두 연주자에게 맞는 곡을 고르고 편곡을 의뢰해 공연장과 행사에서 선보일 프로그램으로 만듭니다.','Choose songs that suit both players, commission arrangements and turn them into a programme for venues and events.']}
 ];
 function project(n){
  const p=concepts[n];
