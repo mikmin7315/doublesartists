@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ko"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#111b2b">
+<meta name="description" content="밴드와 악기 연주자를 관리하는 엔터테인먼트 회사 더블에스. 대중음악을 중심으로 섭외와 일정, 음반과 영상, 공연과 행사를 맡습니다.">
+<meta property="og:title" content="더블에스 아티스트 매니지먼트 | Double S Artist Management">
+<meta property="og:description" content="밴드와 연주자를 위한 매니지먼트. 섭외와 일정, 음반과 영상, 공연과 행사를 관리합니다.">
+<meta property="og:site_name" content="Double S Artist Management">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://mikmin7315.github.io/doublesartists/v1/assets/cover2.jpg">
+<title>더블에스 아티스트 매니지먼트 | Double S</title>
+<link rel="icon" href="assets/favicon.svg"><link rel="preload" href="assets/guitarist.webp" as="image">
+<link rel="stylesheet" href="style.css?v=8"><script defer src="app.js?v=8"></script></head>
+<body>
+<a class="skip" href="#company" data-text="skip">사업 분야 바로가기</a>
+<main id="home">
+<section class="hero" aria-label="Double S">
+<div class="backdrop" aria-hidden="true"><img class="on" src="assets/guitarist.webp" alt="" fetchpriority="high"><img src="assets/openair.webp" alt=""><img src="assets/session.webp" alt=""><img src="assets/tour.webp" alt=""></div>
+<header>
+<a class="logo" href="#home" aria-label="Double S"><img src="assets/ss.svg" alt=""><span>DOUBLE S</span></a>
+<nav aria-label="Main" id="nav"><a href="#company">COMPANY</a><a href="#projects">PROJECTS</a><a href="#downloads">PROFILE</a><a href="#contact">CONTACT</a></nav>
+<div class="language"><button id="ko" aria-pressed="true" lang="ko" aria-label="한국어">KO</button><i></i><button id="en" lang="en" aria-pressed="false" aria-label="English">EN</button></div>
+<button id="burger" aria-label="메뉴" aria-controls="nav" aria-expanded="false"><b></b><b></b></button></header>
+<div class="subject">
+<div class="kicker" data-text="specialty">더블에스 아티스트 매니지먼트</div>
+<div aria-live="polite" aria-atomic="true" id="hero-slide">
+<h1><em>Artist</em> <span>Management</span></h1>
+<p class="tagline">밴드와 연주자를 위한 매니지먼트</p>
+<p class="description">연주에만 집중하세요. 섭외와 일정, 음반과 공연은 더블에스가 관리합니다.</p></div>
+<div class="hero-actions"><a class="line-link" id="hero-open" href="#company"><span data-text="more">사업 분야 보기</span><span class="plus" aria-hidden="true"></span></a>
+<a class="line-link talk" href="#contact"><span data-text="talk">협업 문의</span></a></div>
+</div>
+<div class="switches" role="group" aria-label="사업 분야"></div>
+</section>
+<section class="company" id="company">
+<div class="about-mini"><img src="assets/ss.svg" alt="">WHAT WE DO</div>
+<div class="about-content"><h2 data-text="heading">연주하는 사람들을 위한
+엔터테인먼트 회사</h2><p data-text="story">더블에스는 밴드와 악기 연주자를 관리하는 엔터테인먼트 회사입니다. 대중음악을 중심으로 클래식까지, 기타·베이스·드럼·건반·현악기를 연주하는 아티스트의 섭외와 일정, 음반과 공연을 맡습니다.</p>
+<div class="worklist">
+<details><summary><span data-text="development"></span><i class="plus"></i></summary><p data-text="devbody"></p></details>
+<details><summary><span data-text="music"></span><i class="plus"></i></summary><p data-text="musicbody"></p></details>
+<details><summary><span data-text="partnership"></span><i class="plus"></i></summary><p data-text="partbody"></p></details>
+<details><summary><span data-text="touring"></span><i class="plus"></i></summary><p data-text="tourbody"></p></details>
+</div><a class="line-link proposal" href="#projects"><span data-text="inquiry"></span><i class="plus" aria-hidden="true"></i></a></div></section>
+<section class="artists light" id="projects">
+<div class="section-top"><h2>Projects</h2><p class="caption" data-text="projectNote"></p></div>
+<div class="roster"></div><p class="disclaimer" data-text="notice"></p>
+</section>
+<section id="downloads" class="docs light"><div class="downloads-top"><h2>Company Profile</h2><span data-text="sheetInfo"></span></div>
+<div class="dlgrid"><a href="DoubleS-KO.pdf?v=8" download="DoubleS-KO.pdf" hreflang="ko"><span lang="ko">회사 소개서</span><small>한국어 · PDF</small><i class="dl-icon" aria-hidden="true"></i></a>
+<a href="DoubleS-EN.pdf?v=8" download="DoubleS-EN.pdf" hreflang="en"><span lang="en">Company Profile</span><small>English · PDF</small><i class="dl-icon" aria-hidden="true"></i></a></div></section>
+<section id="contact" aria-labelledby="contact-title">
+<div class="about-mini"><img src="assets/ss.svg" alt="">CONTACT</div>
+<div class="contact-info">
+<h2 id="contact-title" data-text="contactTitle">협업 문의</h2>
+<p data-text="contactIntro">밴드·연주자 섭외, 음반·영상 제작, 소속 활동에 대해 더블에스와 이야기해 보세요.</p>
+<div class="phone-actions"><a href="tel:+821073747315" id="business-number"><span data-text="number">010-7374-7315</span></a>
+<button type="button" id="copy-phone"><span data-text="copy">번호 복사</span></button></div>
+<span role="status" id="copy-status"></span></div></section>
+</main>
+<footer><a class="logo" href="#home" aria-label="Double S"><img src="assets/ss.svg" alt=""><span>DOUBLE S</span></a><span data-text="footer"></span><button id="top">BACK TO TOP</button></footer>
+<dialog aria-labelledby="panel_title" id="panel"><button id="close" aria-label="닫기" autofocus><i class="plus"></i></button><div id="content"></div></dialog>
+</body></html>
